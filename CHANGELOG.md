@@ -3,6 +3,29 @@
 Uma seção por entrega, da mais nova para a mais velha. O que mudou para quem
 usa — a lista de arquivos está no histórico do git.
 
+## 3.4 — O produto fala em negócio — 2026-11-30
+
+- O app deixou de dizer "salão": toda tela, aviso e mensagem de erro fala em
+  "negócio". O que o produto faz é agenda por horário, e isso não é só beleza.
+- No app do cliente, mudou o aviso de agenda fechada e as respostas de pedido e
+  de cancelamento. Endereço que não é de nenhum negócio responde "Negócio não
+  encontrado para este endereço.", com o mesmo 404 de antes.
+- Nas telas da equipe, mudou a tarja de suspensão e a de acesso de suporte, a
+  entrada da equipe, a carteira de clientes e o cadastro de pessoas. No guia, o
+  passo a passo virou "Montar o negócio".
+- Os dois erros de autorização acompanharam: "Só o dono do negócio acessa esta
+  área." e "O negócio precisa de pelo menos um dono.".
+- No backoffice, o título e o item de menu viraram "Negócios", junto com os
+  botões, os campos de exemplo e os erros da lista e do formulário.
+- `bun run salao:novo` virou `bun run negocio:novo`: quem tem o comando anotado
+  precisa trocar. O README foi reescrito no mesmo vocabulário.
+- Um teste novo trava o texto das notificações: nenhuma mensagem pode citar
+  "salão" nem "beleza", e tipo novo de mensagem sem amostra não compila.
+- Ficou de fora, de propósito, o que ninguém lê na tela: as rotas `/saloes` do
+  backoffice, os dados de exemplo (`beleza-pura.localhost`,
+  `carla@belezapura.com.br`), os comentários do código e o nome da migração
+  `0006_tema-do-salao`.
+
 ## 3.3 — Um lugar só para os nomes da rede — 2026-11-17
 
 - O código passou a ser todo em inglês. O que a pessoa lê e digita continua em
